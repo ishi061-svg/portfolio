@@ -402,4 +402,22 @@ const WORKS = [
     link: { url: 'https://github.com/ishi061-svg/se-head-trimmer', label: 'GitHubで見る' },
     images: ['app/se-head-trimmer.png'],
   },
+  {
+    id: 'douga-matome-encode', cat: 'app',
+    tools: 'Claude Code / Python・tkinter・tkinterdnd2・ffmpeg（NVENC）',
+    title: '動画まとめエンコード',
+    desc: 'Osmo Pocket などで撮った 4K 動画を、Googleフォトに上げやすい 1080p にまとめて変換する Windows のアプリです。',
+    goal: '4K 動画は大きすぎて、たまに見返す用のクラウドに上げるのをためらっていたため',
+    result: '撮影した動画の変換に実際に使用した。8本で 3.8GB が 271.7MB（約7%）になった',
+    points: [
+      'グラボ（NVENC）で変換するので、10秒の 4K 動画が約6秒で終わる',
+      '画質の設定は、スマホで見比べて「いい感じ」に決めた',
+      '撮影日時を引き継ぐので、Googleフォトで撮った順に並ぶ',
+      '元の動画は消さず、同じ場所の「1080p」フォルダに同じ名前で保存',
+      '変換済みの動画はスキップし、途中で中止もできる',
+      'ドラッグ＆ドロップでまとめて入れられ、ダブルクリックで使える exe にした',
+      '紹介画像は、お店のお菓子のパッケージ風にした',
+    ],
+    images: ['app/douga-matome-encode.png', 'app/douga-matome-encode-catch.png'],
+  },
 ];
